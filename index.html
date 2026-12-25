@@ -3,46 +3,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Data Analytics Portfolio</title>
+  <title>Talha Hussain | Data Analyst & Data Scientist</title>
   <style>
+    :root {
+      --primary: #0969da;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+    }
+    * { box-sizing: border-box; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
       max-width: 1150px;
       margin: 0 auto;
       padding: 40px 20px;
-      background-color: #f8f9fa;
-      color: #212529;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.6;
     }
     header {
-      margin-bottom: 30px;
-      border-bottom: 2px solid #e9ecef;
-      padding-bottom: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 30px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
     }
-    h1 { margin: 0 0 8px 0; }
-    .links a { color: #0969da; text-decoration: none; margin-right: 15px; font-weight: 500; }
-    .project-card {
-      background: #ffffff;
-      border: 1px solid #d0d7de;
-      border-radius: 10px;
-      padding: 25px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    h1 { margin: 0 0 6px 0; font-size: 2rem; }
+    .subtitle { font-size: 1.1rem; color: var(--primary); font-weight: 600; margin: 0 0 12px 0; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
+    .links a {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--primary);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      margin: 4px 8px 4px 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid #bfdbfe;
     }
-    .tags { margin: 10px 0 15px 0; }
+    .links a:hover { background: var(--primary); color: #fff; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+    h2 {
+      margin-top: 0;
+      border-bottom: 1px solid #eaeef2;
+      padding-bottom: 10px;
+      font-size: 1.35rem;
+    }
+    .tags { margin: 12px 0 16px 0; }
     .tag {
       display: inline-block;
       background: #ddf4ff;
-      color: #0969da;
+      color: var(--primary);
       padding: 3px 10px;
       border-radius: 12px;
       font-size: 0.85em;
       font-weight: 600;
-      margin-right: 6px;
+      margin: 3px 6px 3px 0;
     }
     .dashboard-container {
       margin-top: 20px;
-      border: 1px solid #e1e4e8;
-      border-radius: 6px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
       overflow: hidden;
     }
     iframe {
@@ -51,37 +84,127 @@
       border: none;
       display: block;
     }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .mini-card {
+      border: 1px solid #eaeef2;
+      border-radius: 8px;
+      padding: 16px;
+      background: #fbfcfd;
+    }
+    .mini-card h3 { margin: 0 0 6px 0; font-size: 1.05rem; }
+    .mini-card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+    .exp-item { margin-bottom: 18px; }
+    .exp-item:last-child { margin-bottom: 0; }
+    .exp-header { display: flex; justify-content: space-between; flex-wrap: wrap; font-weight: 600; }
+    .exp-sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 6px; }
   </style>
 </head>
 <body>
 
   <header>
-    <h1>Your Name</h1>
-    <p>Data Analyst | Excel &amp; Business Intelligence</p>
+    <h1>Talha Hussain</h1>
+    <p class="subtitle">Data Analyst | Mathematician | Data Scientist</p>
+    <p class="meta">📍 Lahore, Pakistan &nbsp;|&nbsp; 📞 0316 7552317 &nbsp;|&nbsp; ✉️ iam.hussaintalha@gmail.com</p>
+    <p>Data Scientist with a strong mathematical background (MPhil in Data Science, MSc in Mathematics). Proficient in Excel, Power BI, Python, and Machine Learning, with proven experience building predictive models and interactive dashboards to deliver data-driven business solutions.</p>
     <div class="links">
       <a href="https://linkedin.com" target="_blank">LinkedIn</a>
       <a href="https://github.com" target="_blank">GitHub</a>
-      <a href="mailto:your.email@example.com">Email Me</a>
+      <a href="https://www.kaggle.com/hussaintalha" target="_blank">Kaggle</a>
+      <a href="https://www.coursera.org/user/158921ddb68d83a7793d732e570c9ae9" target="_blank">Coursera</a>
+      <a href="mailto:iam.hussaintalha@gmail.com">Email Me</a>
     </div>
   </header>
 
-  <section class="project-card">
-    <h2>Interactive Excel Dashboard</h2>
+  <!-- FEATURED INTERACTIVE EXCEL DASHBOARD -->
+  <section class="card">
+    <h2>📊 Featured Project: Interactive Excel Dashboard</h2>
     <div class="tags">
       <span class="tag">Microsoft Excel</span>
       <span class="tag">PivotTables</span>
-      <span class="tag">Slicers</span>
+      <span class="tag">Interactive Slicers</span>
+      <span class="tag">KPI Reporting</span>
       <span class="tag">Data Visualization</span>
     </div>
-    <p><strong>Overview:</strong> Interactive dashboard built in Excel to track performance metrics and filter key trends dynamically.</p>
-    <p><strong>Key Insights:</strong></p>
-    <ul>
-      <li>Replace this bullet with your top finding from the dashboard.</li>
-      <li>Replace this bullet with a second actionable insight or trend.</li>
-    </ul>
+    <p>An interactive business intelligence dashboard built in Microsoft Excel to monitor key operational metrics, filter performance dynamically using slicers, and surface actionable trends.</p>
 
     <div class="dashboard-container">
-      <iframe width="100%" height="680" frameborder="0" scrolling="no" src="https://1drv.ms/x/c/47bcd42065dd5a44/IQQNhyHMro9ZQ7tvTJNOnw-2AVz5-eovnxPu6XEKpUiFsLc?em=2&AllowTyping=True&wdHideGridlines=True&wdHideHeaders=True&wdDownloadButton=True&wdInConfigurator=True"></iframe>
+      <iframe width="100%" height="680" frameborder="0" scrolling="no" src="https://1drv.ms"></iframe>
+    </div>
+  </section>
+
+  <!-- DATA SCIENCE & ML PROJECTS -->
+  <section class="card">
+    <h2>🚀 Data Science &amp; Analytics Projects</h2>
+    <div class="grid">
+      <div class="mini-card">
+        <h3>🎨 Real vs. Ghibli Image Classification</h3>
+        <p>MPhil Thesis comparative study evaluating Deep Learning architectures for distinguishing real imagery from Studio Ghibli art styles.</p>
+      </div>
+      <div class="mini-card">
+        <h3>🚗 Car Price Prediction</h3>
+        <p>End-to-end Machine Learning preprocessing pipeline and model optimization achieving 95% prediction accuracy.</p>
+      </div>
+      <div class="mini-card">
+        <h3>🍷 Wine Review Analysis</h3>
+        <p>Statistical hypothesis testing and ML modeling to uncover key drivers of wine quality ratings and pricing.</p>
+      </div>
+      <div class="mini-card">
+        <h3>😊 Sentiment Classification</h3>
+        <p>Full NLP preprocessing and multi-model Deep Learning pipeline built for text sentiment deployment.</p>
+      </div>
+      <div class="mini-card">
+        <h3>📱 Mobile Usage &amp; Mental Health</h3>
+        <p>Quantitative statistical testing to identify significant correlations between screen usage patterns and mental health indicators.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section class="card">
+    <h2>💼 Work Experience</h2>
+    <div class="exp-item">
+      <div class="exp-header">
+        <span>Data Analyst — Lahore Waste Management Company (LWMC)</span>
+        <span>July 2024 – Present</span>
+      </div>
+      <div class="exp-sub">Lahore, Pakistan</div>
+      <ul>
+        <li>Analyze operational and organizational datasets to support management decision-making and KPI tracking.</li>
+        <li>Build interactive dashboards, reports, and data summaries while validating data accuracy across departments.</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <div class="exp-header">
+        <span>Data Analyst — The Game Storm Studios (Pvt.) Ltd.</span>
+        <span>May 2024 – June 2024</span>
+      </div>
+      <div class="exp-sub">Lahore, Pakistan</div>
+      <ul>
+        <li>Analyzed player behavior telemetry and built interactive Power BI dashboards to optimize user engagement and game performance.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION & SKILLS -->
+  <section class="card">
+    <h2>🎓 Education &amp; Core Skills</h2>
+    <div class="grid">
+      <div class="mini-card">
+        <h3>Education</h3>
+        <p><strong>MPhil in Data Science</strong> — University of the Punjab (2023–2026)<br>
+        <strong>MSc in Mathematics</strong> — University of Okara (2021–2023)<br>
+        <strong>BSc Mathematics &amp; Physics</strong> — University of the Punjab (2018–2020)</p>
+      </div>
+      <div class="mini-card">
+        <h3>Technical Stack</h3>
+        <p><strong>BI &amp; Spreadsheets:</strong> Excel, Power BI, PivotTables, Power Query<br>
+        <strong>Programming &amp; AI:</strong> Python, Pandas, NumPy, Machine Learning, Deep Learning, NLP<br>
+        <strong>Tools:</strong> GitHub, Jupyter, Google Colab, VS Code</p>
+      </div>
     </div>
   </section>
 
