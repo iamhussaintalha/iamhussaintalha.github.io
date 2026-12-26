@@ -17,7 +17,7 @@ nav b{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-item
 main{max-width:1100px;margin:auto;padding:0 22px}
 section{padding:70px 0 0}
 .mono{font:500 13px "JetBrains Mono",monospace;color:var(--deep);letter-spacing:.14em;text-transform:uppercase}
-h1{font-size:clamp(56px,11vw,120px);font-weight:800;line-height:1;letter-spacing:-.04em;margin:22px 0}
+h1{font-size:clamp(44px,7.5vw,84px);font-weight:800;line-height:1;letter-spacing:-.04em;margin:22px 0}
 h2{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin:8px 0 28px}
 h3{font-size:22px;font-weight:800;line-height:1.3}
 p,li{color:var(--mute)}
@@ -43,31 +43,36 @@ ul{padding-left:18px}
 .year{color:var(--teal);font-weight:800;font-size:24px}
 footer{margin-top:80px;padding:34px 22px;text-align:center;border-top:1px solid var(--line)}
 @media(max-width:760px){.hero,.edu{grid-template-columns:1fr}}
+body{zoom:1.15}
+@media(max-width:760px){body{zoom:1.07}.grid{grid-template-columns:1fr}}
+#about p+p{margin-top:14px}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+h1{grid-column:1/-1;font-size:clamp(18px,4.8vw,60px);white-space:nowrap;letter-spacing:-.03em;line-height:1.3;margin:0}
+.photo{width:80%;border:10px solid #fff;outline:6px solid #0e9aa7}
+body{background:linear-gradient(160deg,#f3f7ff,#fff 45%,#effcfb)}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><b>TH</b><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Let’s talk</a></nav>
+<nav aria-label="Main"><b>TH</b><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#workshops">Workshops</a><a href="#awards">Awards</a><a href="#contact">Let’s talk</a></nav>
 <main>
 <header class="hero">
+ <h1>Hi 👋, I’m Talha Hussain</h1>
  <div>
-  <span class="mono pill">Data Analyst and Data Scientist</span>
-  <h1>Talha<br>Hussain</h1>
-  <p class="lead">I turn operational data into dashboards and useful action.</p>
-  <p>MS Data Science (PUCIT ’26) with a Mathematics background. I work with Excel, Power BI, Python, Power Automate and SharePoint.</p>
-  <div class="btns"><a class="btn" href="#projects">View projects</a><a class="btn" href="resume.pdf" download>Download resume</a><a class="btn" href="#contact">Contact me</a></div>
+  <span class="mono pill">A data-driven professional</span>
+  <p class="lead">Turning data into dashboards and useful action.</p>
+  <p>I turn raw numbers into clear answers that help teams make better decisions. I work with Excel, Power BI and Python.</p>
+  <div class="btns"><a class="btn" href="#projects">View projects</a><a class="btn" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoXChhbm9ueW1vdXNcKSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTIyNjE2NTEwMiswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTIyNjE2NTEwMiswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoXChhbm9ueW1vdXNcKSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNCAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMTU2OQo+PgpzdHJlYW0KR2F0bTtiQXU+cSddJlg6bWFDT0UkbjpJLW06bl9DUEUkYCJXJixIMys7LDshUENzOS5FZzVoL3BBaCIiXFRaJW5ubjxkOyIybUBzZ3QsdCI1KDgmRS0zX2ZtS1xoK18uLVQpaTdSPkFkZEgkYEstViZZLiJuZyNINylTITFNa1goJTJ0NFYsJihMTF9tZnFQNm43JHNOXGVJUFVYKT9PLCdfRVZnJjc+YTgtN0tzMj1JcThEXEM/dChucThASUJfISs1NSRuSElKKV40WElYZ0Y0L2JbKilJUiMtXW1zT0JScyhhWTJYUk5PPFVwOVdDVCwxMl4/NlRkUkxONjZVbjVQWUduc3EyZFxKOyU4bmwlRmJwdFxnMnFjSi1nMTkjTVJgbG1vbFMpVSYnI104NUZORTorVF1jR203RzgwbDNMcUZpOUxZWS4+ck1VTTpdYmQ3S1tTMF5mTTQ+TXAtImVGYk5UVS4pLm5yPWVkZGZGdG4hUlVrSi90ZiNPPHIqNzs0KjpaOWouJEA9KXFIQCxZR1hWLUs+N2MsMTQ+SmJJblo9SnNRZjxram5WJi5zTENzVnRNOk8/PkQtN0I3cDFDQU5IO1FWR2M0bmA+O0RpOzluIThZYi9dcE0jcTw/P0xaQmY5aGw0bmk2PTYxX1ZTc0dkLDFnV1FWIl5HZHImTWtdU1QpJW5YOEZURlIjWnJZPW9sRj87ITIjJWIkK18oOUNiJidLX0Y8VllmQzxROHMpOVw5OkpTYEFMXVJULzw7MExcb1xgIjhbWV5eX0FRY0duaisiOE01ck0iPEtdZW0icnItU2V0dUkrXHJOTTE4QmpRYyNWKT0nakxeLCI1PEFAVmchcDZNKl9NaTozWCU0OEBbczNLU19fIT9TJVJyLFBTLGJaIXJJRlQ/c3U7XiI5ZC5AO0YnWiEqbi1fJXBJJ0I3TCwkN1dXU1RqQ28waTduMGVCcU4rQTVVJ1skI05IPEUyYSYtNTBjLlBzIVY6LEM1NClsNTk7LkxmSCojZ1BEOFolPm5qVWFnPWdWRidQUEBYRi1mZFtkZlhsUTtfOy5Fc0hTUmAsc1xNcWxaWC1hSUkiYV1QYzJLK0FCbV5vY19bcilbcEo1RStJJSk1WU5wN0J0N3VUUi9yL2A2V2MoTWEyRks5LjxuSEJqb1I8QjghXiNPJEE6LzBhZVQtcDZ0ND5yPmVaNDJvSzZOaFIjVl5IWE1fMmteai5JZlJiXnFtU0RkOkYqJyQ1YFlrZkooUWVXTzlFYTFmb2lwPlldQ0EnOV87WV1ea0lTYz0wQyN0MV4qWi1jcSohW3NVbHAsZE1VIkhGQ2kocWE6KFxFVlZDY0YkJj1AImxGYGJsci5hY0wlb1ViWm5jSzRIZFxEbm5bayksbkpLW2hGQlZIWjMnW1BTVV9KM0psSVsuZ2hZZlBDKmZNWG1sbyoqOF0/UkU4Y1JzOEkvJzk5XCRtSiQqVUJgQFQmV0lEPiNOOD11QDZJYEk0Q2VhIWpZImA/JTsnJ1UpR2kzJWA+WjxbPStBa0AnLF89dU5icnVDQicsODpGNSNMNjZ1KiU9QS8nUSwxZ2VbI1hGMDViXE9KKVxSRUxUV2dqQnUoSCYrVEZaSWtoKTBva1VJN3A+Z1RBTU5MVlZBTDFxJChpOnNNaS5DS3J0Q2I4SStaMWsvTi47MVZxJlphXGJpVCptbF49cVpKYlpCQlxEQCZYMGE9NVYmOG4hR0g8Ry9sJHAmZyU1X0JHanVOVG4jbEpmNytwUyMsbGBMWDohVm5dIUJyK1o5akYoZmRKWS5kJD5eJSFqLFs5JDAvTUVBc20lO1chPGVMczFgKjx0QStvOTtUMGwyS3UlTmUrWj9hNTIpbzlmRi5FIV1qJjNNTHRGOjxPJkEtaj9WQSNVJUc6JT9rMGM9WU8pLFYiQDUpcF5RI1pOXVVsUnQsMFA1QFEqK0BhXl5BdVA+ZURmVDRbWHBSdUItazg2VFpjQUxaO2ViQ2MiW08qUzJGIjVRPnRjQCVNN1JFNlpaYlBHUCUxOWpPcUwpWDpKITw1YjU0UUI+RWBwP2QuI0lMXX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNTkyIDAwMDAwIG4gCjAwMDAwMDA4NzIgMDAwMDAgbiAKMDAwMDAwMDkzMSAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzwyZTgwZjkyZjYzYjA2ZjhlMWNhNzhjYjg4ODNhMGNjZD48MmU4MGY5MmY2M2IwNmY4ZTFjYTc4Y2I4ODgzYTBjY2Q+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjI1OTEKJSVFT0YK" download="Talha_Hussain_Resume.pdf">Download resume</a><a class="btn" href="#contact">Contact me</a></div>
  </div>
- <div class="orbit"><i></i><i></i><div class="photo">TH<img src="photo.jpg" alt="Talha Hussain" onerror="this.remove()"></div></div>
+ <div class="orbit"><div class="photo">TH<img src="photo.jpg" alt="Talha Hussain" onerror="this.remove()"></div></div>
 </header>
 
 <section id="about"><span class="mono">About</span><h2>Solving practical problems<br>with data</h2>
- <div class="card"><p>I'm a data professional with a background in Mathematics and Data Science, and I enjoy solving practical problems with data, technology and clear thinking.My experience covers operational data analysis, dashboard development, reporting and process improvement across waste management, apparel and game development. I like understanding how things work, finding where they can work better and turning findings into useful action.
-My studies have given me a strong foundation in statistics, machine learning, deep learning, natural language processing and computer vision. I also work with Excel, Power BI, Python, Power Automate and SharePoint to analyze information and automate routine tasks.
-I'm open to opportunities in data, AI, automation and business operations where I can learn, contribute and grow. Let's connect</p></div>
+ <div class="card"><p>I’m a data professional with a background in Mathematics and Data Science, and I enjoy solving practical problems with data, technology and clear thinking.</p><p>My experience covers data analysis, dashboard development, reporting and process improvement across waste management, apparel and game development. I like understanding how things work, finding where they can work better and turning findings into useful action.</p><p>My studies have given me a strong foundation in statistics, machine learning, deep learning, natural language processing and computer vision. I also work with Excel, Power BI, Python, Power Automate and SharePoint to analyze information and automate routine tasks.</p><p>I’m open to opportunities in data, AI, automation and business operations where I can learn, contribute and grow. Let’s connect.</p></div>
 </section>
 
 <section id="experience"><span class="mono">Experience</span><h2>Where I’ve worked</h2>
  <div class="grid">
-  <article class="card"><h3>Data Analyst</h3><p class="role">Lahore Waste Management Company</p><p>Jul 2025 – Present, full-time, Lahore</p><ul><li>Analyze and model operational data to optimize waste collection routes, improve fleet management and support data-backed decisions.</li></ul></article>
+  <article class="card"><h3>Data Analyst</h3><p class="role">Lahore Waste Management Company</p><p>Jul 2025 – Present, full-time, Lahore</p><ul><li>Analyze and model data to optimize waste collection routes, improve fleet management and support data-backed decisions.</li></ul></article>
   <article class="card"><h3>Management Trainee Officer</h3><p class="role">Taiga Apparel (Private) Ltd.</p><p>May – Jul 2026, full-time, Lahore</p><ul><li>Assisted in business operations, data analysis, reporting, project coordination and process improvement.</li></ul></article>
   <article class="card"><h3>Data Analyst Intern</h3><p class="role">The Game Storm Studios</p><p>May – Jun 2024, Lahore</p><ul><li>Analyzed game data, built dashboards and found insights to improve performance and engagement.</li></ul></article>
  </div>
@@ -100,18 +105,31 @@ I'm open to opportunities in data, AI, automation and business operations where 
  <div class="edu"><div class="year">2014 – 2016</div><div class="card"><h3>Matric, Science</h3><p>Muslim Model High School. 931/1100.</p></div></div>
 </section>
 
-<section id="certificates"><span class="mono">Certificates</span><h2>Courses and awards</h2>
- <div class="grid">
-  <div class="card"><h3>Automation and business</h3><ul><li>Automize Monthly Report Creation with Power Automate (2026)</li><li>Create PDF Balance Report using HTML, Excel &amp; Power Automate (2026)</li><li>Use Power Automate &amp; SharePoint to Automate Invoice Sending (2026)</li><li>Business Analysis &amp; Process Management (2026)</li></ul></div>
-  <div class="card"><h3>Data and spreadsheets</h3><ul><li>Getting Started in Google Analytics (2026)</li><li>Create Charts and Dashboard using Google Sheets (2026)</li><li>Using Basic Formulas and Functions in Excel (2025)</li><li>Getting Started with Microsoft Excel (2025)</li><li>Introduction to Data Analysis using Excel (2024)</li></ul></div>
-  <div class="card"><h3>Deep learning and awards</h3><ul><li>Neural Networks and Deep Learning, DeepLearning.AI (2024)</li><li>Deep Learning Models workshop, GC University Faisalabad (2023)</li><li>Best Event Organizer, Spring Sports Gala, University of Okara (2023)</li></ul></div>
- </div>
-</section>
+<section id="certificates"><span class="mono">Certificates</span><h2>Coursera certificates</h2><div class="grid"><article class="card"><h3>Automize Monthly Report Creation with Power Automate</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/QPSVDI56QXJD">View certificate</a></p></article><article class="card"><h3>Create PDF Balance Report using HTML, Excel &amp; Power Automate</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/CS7ASYGT19N3">View certificate</a></p></article><article class="card"><h3>Use Power Automate &amp; SharePoint to Automate Invoice Sending</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/65D7P28XVUC1">View certificate</a></p></article><article class="card"><h3>Business Analysis &amp; Process Management</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/K31NTLVNMZAD">View certificate</a></p></article><article class="card"><h3>Getting Started in Google Analytics</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/35SQ2OK0OM10">View certificate</a></p></article><article class="card"><h3>Create Charts and Dashboard using Google Sheets</h3><p>Coursera, Dec 2026</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/ZFZWZXVR6985">View certificate</a></p></article><article class="card"><h3>Using Basic Formulas and Functions in Microsoft Excel</h3><p>Coursera, Jun 2025</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/F3DHDOX9VQUE">View certificate</a></p></article><article class="card"><h3>Getting Started with Microsoft Excel</h3><p>Coursera, Jun 2025</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/GCON75NOG0EJ">View certificate</a></p></article><article class="card"><h3>Introduction to Data Analysis using Microsoft Excel</h3><p>Coursera, Aug 2024</p><p><a class="role" href="https://www.coursera.org/account/accomplishments/records/J482C1CMG411">View certificate</a></p></article><article class="card"><h3>Neural Networks and Deep Learning</h3><p>DeepLearning.AI on Coursera, May 2024</p><p><a class="role" href="https://coursera.org/share/1e9d8dc7fc5748cae5ca73a4366c4b90">View certificate</a></p></article></div></section>
+
+<section id="workshops"><span class="mono">Workshops</span><h2>Workshops</h2><article class="card"><h3>Deep Learning Models for Image Recognition and Dynamical Simulation</h3><p class="role">Government College University, Faisalabad</p><p>Two-day training workshop with poster and quiz competitions, 19–20 June 2023.</p></article></section>
+
+<section id="awards"><span class="mono">Awards</span><h2>Honors and awards</h2><article class="card"><h3>Best Event Organizer, Spring Sports Gala 2023</h3><p class="role">University of Okara with Cheezious</p><p>Awarded in April 2023 for organizing a successful university sports event.</p></article></section>
 
 <section id="contact"><div class="card"><span class="mono">Contact</span><h2>Let’s work with your data.</h2>
  <div class="btns"><a class="btn" href="mailto:iam.hussaintalha@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/talha-hussain-a96029300">LinkedIn</a></div></div>
 </section>
 </main>
 <footer><b>Talha Hussain</b><p>© 2026</p></footer>
+<canvas id="bg" aria-hidden="true"></canvas>
+<script>
+const c=document.getElementById('bg'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H;
+function size(){W=c.width=c.clientWidth;H=c.height=c.clientHeight}
+function draw(ms){const t=still?0:ms/2500;x.clearRect(0,0,W,H);
+x.strokeStyle='#4c1d950d';x.lineWidth=1;x.beginPath();
+for(let i=0;i<W;i+=48){x.moveTo(i,0);x.lineTo(i,H)}for(let j=0;j<H;j+=48){x.moveTo(0,j);x.lineTo(W,j)}x.stroke();
+for(let i=0;i*34<W;i++){const h=H*(.03+.1*i*34/W)+Math.sin(t+i*.7)*12;x.fillStyle='#0e9aa71c';x.fillRect(i*34+8,H-h,18,h)}
+[['#7c3aed',.62,0],['#0e9aa7',.74,2]].forEach(([col,base,k])=>{const pts=[];for(let i=0;i<=12;i++)pts.push([i*W/12,H*(base-i*.022)+Math.sin(i*1.4+t+k)*26]);
+x.beginPath();pts.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.strokeStyle=col+'55';x.lineWidth=2;x.stroke();
+x.fillStyle=col+'88';pts.forEach(q=>{x.beginPath();x.arc(q[0],q[1],4,0,7);x.fill()})});
+if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw(0)});size();draw(0);
+</script>
 </body>
 </html>
