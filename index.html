@@ -3,210 +3,323 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Talha Hussain — Data Analyst, Data Scientist and MS Data Science graduate.">
   <title>Talha Hussain | Data Analyst & Data Scientist</title>
   <style>
     :root {
-      --primary: #0969da;
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --text: #1f2328;
-      --muted: #656d76;
-      --border: #d0d7de;
+      --bg: #0b1020;
+      --surface: #121a2d;
+      --surface-2: #18233b;
+      --text: #edf2ff;
+      --muted: #aab6cf;
+      --accent: #64d8cb;
+      --accent-2: #8aa7ff;
+      --border: rgba(180, 199, 235, .16);
+      --shadow: 0 18px 50px rgba(0,0,0,.22);
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 40px 20px;
-      background-color: var(--bg);
+      margin: 0;
+      background:
+        radial-gradient(circle at 85% 5%, rgba(100,216,203,.13), transparent 28rem),
+        radial-gradient(circle at 5% 25%, rgba(138,167,255,.12), transparent 30rem),
+        var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
     }
-    header {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 30px;
-      margin-bottom: 25px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: #a1fff1; text-decoration: underline; }
+    .container { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.82); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
-    h1 { margin: 0 0 6px 0; font-size: 2rem; }
-    .subtitle { font-size: 1.1rem; color: var(--primary); font-weight: 600; margin: 0 0 12px 0; }
-    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
-    .links a {
-      display: inline-block;
-      background: #eff6ff;
-      color: var(--primary);
-      text-decoration: none;
-      padding: 6px 14px;
-      border-radius: 6px;
-      margin: 4px 8px 4px 0;
-      font-weight: 600;
-      font-size: 0.9rem;
-      border: 1px solid #bfdbfe;
+    .nav { min-height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .3px; color: var(--text); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 17px; font-size: .88rem; }
+    .nav-links a { color: var(--muted); }
+    .hero { padding: 86px 0 68px; }
+    .hero-card {
+      padding: clamp(28px, 6vw, 64px); border: 1px solid var(--border);
+      border-radius: 28px; background: linear-gradient(135deg, rgba(24,35,59,.96), rgba(18,26,45,.88));
+      box-shadow: var(--shadow); position: relative; overflow: hidden;
     }
-    .links a:hover { background: var(--primary); color: #fff; }
+    .hero-card:after {
+      content: ""; position: absolute; width: 260px; height: 260px; right: -85px; top: -95px;
+      border-radius: 50%; border: 1px solid rgba(100,216,203,.25);
+      box-shadow: 0 0 0 28px rgba(100,216,203,.035), 0 0 0 58px rgba(100,216,203,.025);
+    }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.08; margin: 12px 0; letter-spacing: -2px; }
+    .tagline { max-width: 820px; color: #d5def2; font-size: clamp(1rem, 2vw, 1.22rem); }
+    .location { color: var(--muted); margin: 18px 0 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-block; padding: 11px 18px; border-radius: 999px; font-weight: 700; border: 1px solid var(--border); }
+    .button.primary { background: var(--accent); color: #071a1a; border-color: var(--accent); }
+    .button.secondary { color: var(--text); background: rgba(255,255,255,.04); }
+    section { padding: 34px 0; scroll-margin-top: 82px; }
+    .section-heading { margin-bottom: 22px; }
+    .section-heading h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 0; letter-spacing: -.8px; }
+    .section-heading p { color: var(--muted); margin: 5px 0 0; }
     .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
-      margin-bottom: 25px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+      background: rgba(18,26,45,.88); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px; box-shadow: var(--shadow);
     }
-    h2 {
-      margin-top: 0;
-      border-bottom: 1px solid #eaeef2;
-      padding-bottom: 10px;
-      font-size: 1.35rem;
+    .card + .card { margin-top: 16px; }
+    .card h3 { margin: 0 0 4px; font-size: 1.2rem; }
+    .meta { color: var(--accent-2); font-size: .92rem; margin: 2px 0 12px; }
+    .muted { color: var(--muted); }
+    .detail { margin: 9px 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+    .chip { font-size: .8rem; padding: 5px 10px; border: 1px solid var(--border); border-radius: 99px; color: #c9d5ee; background: rgba(255,255,255,.035); }
+    .subcard { background: var(--surface-2); border: 1px solid var(--border); border-radius: 13px; padding: 15px; margin-top: 14px; }
+    .subcard strong { display: block; margin-bottom: 3px; }
+    .timeline { border-left: 2px solid rgba(100,216,203,.45); margin-left: 7px; padding-left: 22px; }
+    .timeline .card { position: relative; }
+    .timeline .card:before { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); left: -29px; top: 30px; box-shadow: 0 0 0 5px var(--bg); }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .project-grid .card { margin: 0; }
+    .certificate-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+    .certificate-list .subcard { margin: 0; }
+    .footer { border-top: 1px solid var(--border); margin-top: 55px; padding: 28px 0 42px; color: var(--muted); text-align: center; }
+    ul { padding-left: 20px; }
+    @media (max-width: 760px) {
+      .nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .nav-links { gap: 10px 14px; }
+      .hero { padding-top: 38px; }
+      .project-grid, .certificate-list { grid-template-columns: 1fr; }
+      .container { width: min(100% - 28px, 1120px); }
     }
-    .tags { margin: 12px 0 16px 0; }
-    .tag {
-      display: inline-block;
-      background: #ddf4ff;
-      color: var(--primary);
-      padding: 3px 10px;
-      border-radius: 12px;
-      font-size: 0.85em;
-      font-weight: 600;
-      margin: 3px 6px 3px 0;
-    }
-    .dashboard-container {
-      margin-top: 20px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    iframe {
-      width: 100%;
-      height: 680px;
-      border: none;
-      display: block;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 16px;
-    }
-    .mini-card {
-      border: 1px solid #eaeef2;
-      border-radius: 8px;
-      padding: 16px;
-      background: #fbfcfd;
-    }
-    .mini-card h3 { margin: 0 0 6px 0; font-size: 1.05rem; }
-    .mini-card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
-    .exp-item { margin-bottom: 18px; }
-    .exp-item:last-child { margin-bottom: 0; }
-    .exp-header { display: flex; justify-content: space-between; flex-wrap: wrap; font-weight: 600; }
-    .exp-sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 6px; }
   </style>
 </head>
 <body>
-
-  <header>
-    <h1>Talha Hussain</h1>
-    <p class="subtitle">Data Analyst | Mathematician | Data Scientist</p>
-    <p class="meta">📍 Lahore, Pakistan &nbsp;|&nbsp; 📞 0316 7552317 &nbsp;|&nbsp; ✉️ iam.hussaintalha@gmail.com</p>
-    <p>Data Scientist with a strong mathematical background (MPhil in Data Science, MSc in Mathematics). Proficient in Excel, Power BI, Python, and Machine Learning, with proven experience building predictive models and interactive dashboards to deliver data-driven business solutions.</p>
-    <div class="links">
-      <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-      <a href="https://github.com" target="_blank">GitHub</a>
-      <a href="https://www.kaggle.com/hussaintalha" target="_blank">Kaggle</a>
-      <a href="https://www.coursera.org/user/158921ddb68d83a7793d732e570c9ae9" target="_blank">Coursera</a>
-      <a href="mailto:iam.hussaintalha@gmail.com">Email Me</a>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home">Talha Hussain</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#honors">Awards</a><a href="#certifications">Certifications</a><a href="#tests">Test Scores</a>
+      </nav>
     </div>
   </header>
 
-  <!-- FEATURED INTERACTIVE EXCEL DASHBOARD -->
-  <section class="card">
-    <h2>📊 Featured Project: Interactive Excel Dashboard</h2>
-    <div class="tags">
-      <span class="tag">Microsoft Excel</span>
-      <span class="tag">PivotTables</span>
-      <span class="tag">Interactive Slicers</span>
-      <span class="tag">KPI Reporting</span>
-      <span class="tag">Data Visualization</span>
-    </div>
-    <p>An interactive business intelligence dashboard built in Microsoft Excel to monitor key operational metrics, filter performance dynamically using slicers, and surface actionable trends.</p>
+  <main>
+    <!-- 1. PROFILE / INTRODUCTION -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-card">
+          <div class="eyebrow">Data • Analytics • Artificial Intelligence</div>
+          <h1>Talha Hussain</h1>
+          <p class="tagline">MS Data Science (PUCIT ’26) | Data Analyst | Excel • Power BI | Data Scientist | Python | Mathematician</p>
+          <p class="location">Lahore, Punjab, Pakistan</p>
+          <div class="actions">
+            <a class="button primary" href="https://www.linkedin.com/in/talha-hussain-a96029300/" target="_blank" rel="noopener">Contact info / LinkedIn</a>
+            <a class="button secondary" href="https://www.linkedin.com/trust/verification/?isDeepLinkToCCT=true&amp;verificationUrl=https%3A%2F%2Fwww.linkedin.com%2Fverify%2F%3FentryPoint%3Dselfview_topcard" target="_blank" rel="noopener">Verify on LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <div class="dashboard-container">
-      <iframe width="100%" height="680" frameborder="0" scrolling="no" src="https://1drv.ms"></iframe>
-    </div>
-  </section>
+    <!-- 2. ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-heading"><h2>About</h2></div>
+        <div class="card">
+          <p>I'm a data professional with a background in Mathematics and Data Science, and I enjoy solving practical problems with data, technology and clear thinking.</p>
+          <p>My experience covers operational data analysis, dashboard development, reporting and process improvement across waste management, apparel and game development. I like understanding how things work, finding where they can work better and turning findings into useful action.</p>
+          <p>My studies have given me a strong foundation in statistics, machine learning, deep learning, natural language processing and computer vision. I also work with Excel, Power BI, Python, Power Automate and SharePoint to analyze information and automate routine tasks.</p>
+          <p>I'm open to opportunities in data, AI, automation and business operations where I can learn, contribute and grow. Let's connect.</p>
+        </div>
+      </div>
+    </section>
 
-  <!-- DATA SCIENCE & ML PROJECTS -->
-  <section class="card">
-    <h2>🚀 Data Science &amp; Analytics Projects</h2>
-    <div class="grid">
-      <div class="mini-card">
-        <h3>🎨 Real vs. Ghibli Image Classification</h3>
-        <p>MPhil Thesis comparative study evaluating Deep Learning architectures for distinguishing real imagery from Studio Ghibli art styles.</p>
-      </div>
-      <div class="mini-card">
-        <h3>🚗 Car Price Prediction</h3>
-        <p>End-to-end Machine Learning preprocessing pipeline and model optimization achieving 95% prediction accuracy.</p>
-      </div>
-      <div class="mini-card">
-        <h3>🍷 Wine Review Analysis</h3>
-        <p>Statistical hypothesis testing and ML modeling to uncover key drivers of wine quality ratings and pricing.</p>
-      </div>
-      <div class="mini-card">
-        <h3>😊 Sentiment Classification</h3>
-        <p>Full NLP preprocessing and multi-model Deep Learning pipeline built for text sentiment deployment.</p>
-      </div>
-      <div class="mini-card">
-        <h3>📱 Mobile Usage &amp; Mental Health</h3>
-        <p>Quantitative statistical testing to identify significant correlations between screen usage patterns and mental health indicators.</p>
-      </div>
-    </div>
-  </section>
+    <!-- 3. EDUCATION -->
+    <section id="education">
+      <div class="container">
+        <div class="section-heading"><h2>Education</h2></div>
+        <div class="timeline">
+          <article class="card">
+            <h3>University of the Punjab</h3>
+            <div class="meta">Master of Philosophy, MS Data Science · Sep 2023 – Apr 2026</div>
+            <p><strong>Grade:</strong> B-</p>
+            <p>Focused on advanced computational methods, statistical modeling, and artificial intelligence.</p>
+            <p><strong>Key Coursework:</strong> Machine Learning, Statistical &amp; Mathematical Methods for Data Science, Natural Language Processing (NLP), Big Data Analytics, Computer Vision, Modern Information Retrieval, and Research Methodology.</p>
+            <p><strong>Thesis:</strong> A Comparative Study of Deep Learning Models for Real vs. Ghibli Image Classification — Conducted an in-depth evaluation of convolutional neural networks and deep learning architectures to differentiate between real-world photographs and stylized AI-generated/anime imagery.</p>
+            <div class="chips"><span class="chip">Dashboard Building</span><span class="chip">Machine Learning</span><span class="chip">Data Science</span></div>
+            <div class="subcard"><strong>MS Data Science Academic Transcript</strong>Official academic transcript for MS Data Science from the Department of Data Science, University of the Punjab, Lahore. Session 2023–2025, Roll No. MSDSF23M037. Overall CGPA: 2.75/4.00 (67.13%).</div>
+          </article>
 
-  <!-- WORK EXPERIENCE -->
-  <section class="card">
-    <h2>💼 Work Experience</h2>
-    <div class="exp-item">
-      <div class="exp-header">
-        <span>Data Analyst — Lahore Waste Management Company (LWMC)</span>
-        <span>July 2024 – Present</span>
-      </div>
-      <div class="exp-sub">Lahore, Pakistan</div>
-      <ul>
-        <li>Analyze operational and organizational datasets to support management decision-making and KPI tracking.</li>
-        <li>Build interactive dashboards, reports, and data summaries while validating data accuracy across departments.</li>
-      </ul>
-    </div>
-    <div class="exp-item">
-      <div class="exp-header">
-        <span>Data Analyst — The Game Storm Studios (Pvt.) Ltd.</span>
-        <span>May 2024 – June 2024</span>
-      </div>
-      <div class="exp-sub">Lahore, Pakistan</div>
-      <ul>
-        <li>Analyzed player behavior telemetry and built interactive Power BI dashboards to optimize user engagement and game performance.</li>
-      </ul>
-    </div>
-  </section>
+          <article class="card">
+            <h3>University of Okara</h3>
+            <div class="meta">Master's degree, Mathematics · Aug 2021 – Aug 2023</div>
+            <p><strong>Grade:</strong> 3.2/4</p>
+            <p><strong>Activities and societies:</strong> Mathematics Society; involved in problem-solving competitions and academic seminars.</p>
+            <p>Advanced study in applied and theoretical mathematics, building strong quantitative, statistical, and analytical foundations for data science and machine learning.</p>
+            <div class="chips"><span class="chip">Microsoft Excel</span><span class="chip">Mathematical Analysis</span></div>
+            <div class="subcard"><strong>MSc Mathematics Degree Certificate</strong>Official degree certificate for Master of Science in Mathematics from the University of Okara. Session 2021–2023, Serial No. 013125. Awarded with a CGPA of 3.20/4.00.</div>
+          </article>
 
-  <!-- EDUCATION & SKILLS -->
-  <section class="card">
-    <h2>🎓 Education &amp; Core Skills</h2>
-    <div class="grid">
-      <div class="mini-card">
-        <h3>Education</h3>
-        <p><strong>MPhil in Data Science</strong> — University of the Punjab (2023–2026)<br>
-        <strong>MSc in Mathematics</strong> — University of Okara (2021–2023)<br>
-        <strong>BSc Mathematics &amp; Physics</strong> — University of the Punjab (2018–2020)</p>
-      </div>
-      <div class="mini-card">
-        <h3>Technical Stack</h3>
-        <p><strong>BI &amp; Spreadsheets:</strong> Excel, Power BI, PivotTables, Power Query<br>
-        <strong>Programming &amp; AI:</strong> Python, Pandas, NumPy, Machine Learning, Deep Learning, NLP<br>
-        <strong>Tools:</strong> GitHub, Jupyter, Google Colab, VS Code</p>
-      </div>
-    </div>
-  </section>
+          <article class="card">
+            <h3>University of the Punjab</h3>
+            <div class="meta">Bachelor's degree, Science · Oct 2018 – Oct 2020</div>
+            <p><strong>Grade:</strong> 2nd Division</p>
+            <p>Dual-major undergraduate program combining core mathematical sciences with physical sciences.</p>
+            <p><strong>Core Subjects:</strong> Mathematics A &amp; B (Calculus, Algebra, Geometry), Physics (Mechanics, Electromagnetism, Modern Physics), English, and Islamic Studies/Ethics. Built a strong analytical foundation and quantitative reasoning skills.</p>
+            <div class="chips"><span class="chip">Mathematical Analysis</span><span class="chip">Data Analytics</span></div>
+            <div class="subcard"><strong>Bachelor of Science Degree Certificate</strong>Official degree Certificate for Bachelor of Science (Annual 2018–2020) from the University of the Punjab (Reg. No. 2018-acp-83). Subjects: Mathematics and Physics.</div>
+          </article>
 
+          <article class="card">
+            <h3>Superior College</h3>
+            <div class="meta">FSc, Pre-Engineering · Apr 2016 – Aug 2018</div>
+            <p><strong>Grade:</strong> 777/1100 (70%)</p>
+            <p>Pre-Engineering program focusing on Mathematics, Physics, and Chemistry. Built strong analytical and problem-solving foundations for undergraduate studies.</p>
+            <div class="subcard"><strong>Intermediate Pre-Engineering Certificate</strong>Intermediate Annual Examination 2018 Pre-Engineering certificate from BISE Lahore (Roll No. 541600). Key subject: Mathematics (188/200), Physics, Chemistry.</div>
+          </article>
+
+          <article class="card">
+            <h3>Muslim Model High School</h3>
+            <div class="meta">Matric, Science · Apr 2014 – Mar 2016</div>
+            <p><strong>Grade:</strong> 931/1100 (85%)</p>
+            <p>Secondary School Certificate in Science. Studied Mathematics, Physics, Chemistry, and Biology with distinction (A+ grade).</p>
+            <div class="subcard"><strong>Matriculation Science Certificate</strong>Secondary School Certificate (Annual 2016) Science Group from BISE Lahore (Roll No. 167483). Subjects: Mathematics, Physics, Chemistry, Biology.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading"><h2>Experience</h2></div>
+        <div class="timeline">
+          <article class="card">
+            <h3>Data Analyst</h3>
+            <div class="meta">Lahore Waste Management Company · Full-time</div>
+            <p class="muted">Jul 2025 – Present · Lahore, Punjab, Pakistan · On-site</p>
+            <p>Analyze and model operational data to optimize waste collection routes, improve fleet management, and drive data-backed decisions.</p>
+            <div class="chips"><span class="chip">Reporting &amp; Analysis</span><span class="chip">Data Management</span><span class="chip">Operational Analytics</span></div>
+            <p><a href="https://www.linkedin.com/company/1801352/" target="_blank" rel="noopener">Company LinkedIn page</a></p>
+          </article>
+          <article class="card">
+            <h3>Management Trainee Officer</h3>
+            <div class="meta">Taiga Apparel (Private) Ltd. · Full-time</div>
+            <p class="muted">May 2026 – Jul 2026 · Lahore, Punjab, Pakistan · On-site</p>
+            <p>Assisted in business operations, data analysis, reporting, project coordination, and process improvement to support organizational objectives.</p>
+            <div class="subcard"><strong>Management Trainee Officer (MTO) Certificate</strong>Experience certificate for Talha Hussain as MTO at Taiga Apparel (Pvt.) Ltd. (May 2026 – July 2026).</div>
+            <div class="chips"><span class="chip">Reporting &amp; Analysis</span><span class="chip">Data Management</span><span class="chip">Process Improvement</span></div>
+            <p><a href="https://www.linkedin.com/company/11152546/" target="_blank" rel="noopener">Company LinkedIn page</a></p>
+          </article>
+          <article class="card">
+            <h3>Data Analyst</h3>
+            <div class="meta">The Game Storm Studios (Private) Limited · Full-time</div>
+            <p class="muted">May 2024 – Jun 2024 · Lahore, Punjab, Pakistan · On-site</p>
+            <p>Analyzed game data, built dashboards, and uncovered insights to optimize performance and engagement through data driven strategies.</p>
+            <div class="subcard"><strong>Data Analyst Intern Letter</strong>Internship letter for Talha Hussain as Data Analyst Intern at The Game Storm Studios (May 2024 – June 2024).</div>
+            <div class="chips"><span class="chip">Reporting &amp; Analysis</span><span class="chip">Data Management</span><span class="chip">Dashboard Building</span></div>
+            <p><a href="https://www.linkedin.com/company/7951385/" target="_blank" rel="noopener">Company LinkedIn page</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading"><h2>Projects</h2></div>
+        <div class="project-grid">
+          <article class="card">
+            <h3>Clothing Brand Sales Dashboard</h3><div class="meta">Dec 2026 – Dec 2026</div>
+            <p>Developed an interactive Clothing Brand Sales Dashboard using Microsoft Excel to analyze 5,000 synthetic sales records.</p>
+            <p>The dashboard features 12 visualizations, dynamic filters, and key performance indicators (KPIs), including net sales, gross profit, profit margin, total orders, and return rate.</p>
+            <p>It provides insights into sales trends, product category performance, regional sales distribution, and sales channel efficiency, demonstrating practical skills in data analysis, visualization, and business intelligence.</p>
+            <div class="chips"><span class="chip">Microsoft Excel</span><span class="chip">Data Analytics</span><span class="chip">Dashboard</span></div>
+          </article>
+          <article class="card">
+            <h3>Sentimental analysis of customer feedback data using deep learning</h3><div class="meta">Jun 2024 – Jul 2024</div>
+            <p>I conducted a sentiment analysis project on customer feedback data using deep learning techniques. By utilizing advanced models like CNNs, LSTMs, and GRUs, I aimed to accurately classify sentiments in the feedback. The process involved data preprocessing, model training, and hyperparameter tuning. The resulting models achieved high accuracy, providing valuable insights into customer opinions and helping businesses improve their services. This project demonstrated the power of deep learning in analyzing complex textual data.</p>
+            <div class="chips"><span class="chip">Deep Learning</span><span class="chip">Data Visualization</span><span class="chip">NLP</span></div>
+            <p class="muted">Associated with University of the Punjab</p>
+          </article>
+          <article class="card">
+            <h3>Wine Reviews: Data Exploration and Analysis</h3><div class="meta">Feb 2024 – Feb 2024</div>
+            <p>Explore a dataset of wine reviews, analyze wine characteristics, and identify patterns. In this project, I delved into a comprehensive dataset of wine reviews, aiming to uncover key characteristics and patterns. Through meticulous statistical analysis and sophisticated visualization techniques, I was able to extract meaningful insights from the data. This involved examining various attributes such as wine type, origin, and ratings, which provided a clearer understanding of the factors that influence wine quality and consumer preferences. The visual representations I created not only highlighted significant trends but also made the data more accessible and interpretable for stakeholders.</p>
+            <div class="chips"><span class="chip">Data Visualization</span><span class="chip">Data Analytics</span><span class="chip">Statistics</span></div>
+            <p class="muted">Associated with University of the Punjab</p>
+          </article>
+          <article class="card">
+            <h3>Impact of mobile devices on mental health using statistical analysis</h3><div class="meta">Feb 2024 – Feb 2024</div>
+            <p>This project focused on exploring the complex relationship between mobile phone usage and mental health outcomes. By conducting a thorough statistical analysis, I examined various aspects of mobile phone usage, including screen time, usage patterns, and frequency of social media interaction. The findings revealed critical insights into how excessive or inappropriate use of mobile phones can affect mental health, shedding light on issues such as anxiety, depression, and sleep disorders. This research contributes to a deeper understanding of the implications of mobile technology on mental well-being, offering valuable information for public health strategies and personal awareness.</p>
+            <div class="chips"><span class="chip">Data Visualization</span><span class="chip">Data Analytics</span><span class="chip">Statistical Analysis</span></div>
+            <p class="muted">Associated with University of the Punjab</p>
+          </article>
+          <article class="card">
+            <h3>Car price prediction using machine learning</h3><div class="meta">Nov 2023 – Dec 2023</div>
+            <p>I developed an advanced machine learning model to predict car prices, leveraging a variety of regression algorithms. This project involved a detailed analysis of numerous features such as car make, model, year, mileage, and other relevant attributes. By applying rigorous data preprocessing and feature engineering techniques, I ensured the model's accuracy and reliability. The final model provided precise price predictions, which can be instrumental for both consumers and businesses in making informed purchasing and selling decisions.</p>
+            <div class="chips"><span class="chip">Machine Learning</span><span class="chip">Data Visualization</span><span class="chip">Regression</span></div>
+            <p class="muted">Associated with University of the Punjab</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HONORS & AWARDS -->
+    <section id="honors">
+      <div class="container">
+        <div class="section-heading"><h2>Honors &amp; Awards</h2></div>
+        <article class="card">
+          <h3>Best Event Organizer Certificate – Spring Sports Gala 2023</h3>
+          <div class="meta">Issued by University of Okara in Collaboration with Cheezious · Apr 2023</div>
+          <p class="muted">Associated with University of Okara</p>
+          <p>Awarded for outstanding contributions as the Best Event Organizer at the Spring Sports Gala 2023, recognizing exceptional organizational skills and dedication in orchestrating a successful sports event held at the University of Okara. This award highlights the ability to manage and execute large-scale events with efficiency and effectiveness.</p>
+          <div class="subcard"><strong>Best Event Organizer Certificate</strong>Certificate of appreciation presented to Talha Hussain by University of Okara and Cheezious.</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. LICENSES & CERTIFICATIONS -->
+    <section id="certifications">
+      <div class="container">
+        <div class="section-heading"><h2>Licenses &amp; Certifications</h2></div>
+        <div class="certificate-list">
+          <article class="subcard"><strong>Automize Monthly Report Creation with Power Automate</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: QPSVDI56QXJD</span><p>Skills: Microsoft Power Automate, Reporting &amp; Analysis</p></article>
+          <article class="subcard"><strong>Create PDF Balance Report using HTML, Excel &amp; Power Automate</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: CS7ASYGT19N3</span><p>Skills: Microsoft Power Automate, Reporting &amp; Analysis</p></article>
+          <article class="subcard"><strong>Use Power Automate &amp; SharePoint to Automate Invoice Sending</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: 65D7P28XVUC1</span><p>Skills: Microsoft Power Automate, Reporting &amp; Analysis</p></article>
+          <article class="subcard"><strong>Business Analysis &amp; Process Management</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: K31NTLVNMZAD</span><p>Skills: Microsoft Power Automate, Reporting &amp; Analysis</p></article>
+          <article class="subcard"><strong>Getting Started in Google Analytics</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: 35SQ2OK0OM10</span><p>Skills: Reporting &amp; Analysis, Data Analytics</p></article>
+          <article class="subcard"><strong>Create Charts and Dashboard using Google Sheets</strong>Coursera · Issued Dec 2026<br><span class="muted">Credential ID: ZFZWZXVR6985</span><p>Skills: Reporting &amp; Analysis, Data Analytics</p></article>
+          <article class="subcard"><strong>Using Basic Formulas and Functions in Microsoft Excel</strong>Coursera · Issued Jun 2025<br><span class="muted">Credential ID: F3DHDOX9VQUE</span><p>Skills: Reporting &amp; Analysis, Data Analytics</p></article>
+          <article class="subcard"><strong>Getting Started with Microsoft Excel</strong>Coursera · Issued Jun 2025<br><span class="muted">Credential ID: GCON75NOG0EJ</span><p>Skills: Reporting &amp; Analysis, Data Analytics</p></article>
+          <article class="subcard"><strong>Introduction to Data Analysis using Microsoft Excel</strong>Coursera · Issued Aug 2024<br><span class="muted">Credential ID: J482C1CMG411</span><p>Skills: Reporting &amp; Analysis, Data Analytics</p></article>
+          <article class="subcard"><strong>Two-Day Training Workshop on Deep Learning Models for Image Recognition and Dynamical Simulation &amp; Poster, Quiz Competition</strong>Government College University, Faisalabad · Issued Jun 2023 · Expires Dec 2036<p>Participated in a two-day training workshop focused on Deep Learning Models for Image Recognition and Dynamical Simulation, along with poster and quiz competitions. Organized by the Department of Mathematics, Government College University Faisalabad (June 19–20, 2023).</p></article>
+          <article class="subcard"><strong>Neural networks and Deep learning</strong>DeepLearning.AI · Issued May 2024<p>Skills: Python (Programming Language), Reporting &amp; Analysis, Deep Learning</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TEST SCORES -->
+    <section id="tests">
+      <div class="container">
+        <div class="section-heading"><h2>Test Scores</h2></div>
+        <article class="card">
+          <h3>Graduate Assessment Test</h3>
+          <div class="meta">NTS · Feb 2023</div>
+          <p><strong>Score:</strong> 71/100</p>
+          <p><strong>Percentile:</strong> 85%</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Talha Hussain · Data Analyst | Data Scientist</p>
+      <p><a href="https://www.linkedin.com/in/talha-hussain-a96029300/" target="_blank" rel="noopener">Connect on LinkedIn</a></p>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
