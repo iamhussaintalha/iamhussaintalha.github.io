@@ -57,21 +57,22 @@
       width: 140px; height: 140px; border-radius: 50%; object-fit: cover;
       border: 3px solid var(--accent); margin-bottom: 16px;
       box-shadow: 0 8px 25px rgba(0,0,0,.4);
-      background: var(--surface-2); /* placeholder bg */
+      background: var(--surface-2);
+      position: relative; z-index: 1;
     }
-    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; }
-    h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.08; margin: 12px 0; letter-spacing: -1px; }
-    .tagline { max-width: 820px; color: #d5def2; font-size: clamp(1rem, 2vw, 1.2rem); }
-    .location-line { color: var(--muted); margin: 8px 0 12px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; font-size: .95rem; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: .78rem; position: relative; z-index: 1; }
+    h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.08; margin: 12px 0; letter-spacing: -1px; position: relative; z-index: 1; }
+    .tagline { max-width: 820px; color: #d5def2; font-size: clamp(1rem, 2vw, 1.2rem); position: relative; z-index: 1; }
+    .location-line { color: var(--muted); margin: 8px 0 12px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; font-size: .95rem; position: relative; z-index: 1; }
     .location-line span { display: inline-flex; align-items: center; gap: 4px; }
-    .social-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 16px 0 20px; }
+    .social-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 16px 0 20px; position: relative; z-index: 1; }
     .social-links a {
       display: inline-block; padding: 8px 16px; border-radius: 999px;
       border: 1px solid var(--border); background: rgba(255,255,255,.04);
       color: var(--text); font-weight: 600; font-size: .88rem; transition: all .2s;
     }
     .social-links a:hover { background: var(--accent); color: #071a1a; border-color: var(--accent); text-decoration: none; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; position: relative; z-index: 1; }
     .button { display: inline-block; padding: 11px 18px; border-radius: 999px; font-weight: 700; border: 1px solid var(--border); }
     .button.primary { background: var(--accent); color: #071a1a; border-color: var(--accent); }
     .button.secondary { color: var(--text); background: rgba(255,255,255,.04); }
@@ -113,12 +114,6 @@
       display: flex; align-items: center; justify-content: center;
       color: var(--muted); font-size: .8rem; margin-top: 12px;
     }
-    .profile-pic-placeholder {
-      width: 140px; height: 140px; border-radius: 50%;
-      background: var(--surface-2); border: 3px solid var(--accent);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--muted); font-size: .8rem; margin-bottom: 16px;
-    }
     @media (max-width: 760px) {
       .nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
       .nav-links { gap: 10px 14px; }
@@ -145,12 +140,13 @@
     <!-- 1. PROFILE / INTRODUCTION -->
     <section class="hero" id="home">
       <div class="container">
-       <img class="profile-pic" src="images/Snapchat-1025254660.jpg" alt="Talha Hussain profile photo">
-          </div>
+        <div class="hero-card">
+
+          <img class="profile-pic" src="images/Snapchat-1025254660.jpg" alt="Talha Hussain profile photo">
 
           <div class="eyebrow">Data • Analytics • Artificial Intelligence</div>
           <h1>Hi 👋, I'm Talha Hussain</h1>
-          <p class="tagline">A data-driven professional </p>
+          <p class="tagline">A data-driven professional</p>
 
           <div class="location-line">
             <span>📍 Lahore, Pakistan</span>
@@ -166,7 +162,11 @@
             <a href="#" target="_blank" rel="noopener">Portfolio</a>
           </div>
 
-       
+          <div class="actions">
+            <a class="button primary" href="mailto:iam.hussaintalha@gmail.com">✉️ Email Me</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/talha-hussain-a96029300/" target="_blank" rel="noopener">LinkedIn Profile</a>
+          </div>
+
         </div>
       </div>
     </section>
@@ -201,7 +201,6 @@
               <strong>MS Data Science Academic Transcript</strong>
               Official academic transcript for MS Data Science from the Department of Data Science, University of the Punjab, Lahore. Session 2023–2025, Roll No. MSDSF23M037. Overall CGPA: 2.75/4.00 (67.13%).
             </div>
-            <!-- Transcript picture placeholder -->
             <div class="img-placeholder">📄 MS Transcript Image</div>
             <div class="img-caption">MS Data Science Transcript</div>
           </article>
@@ -269,7 +268,7 @@
       </div>
     </section>
 
-    <!-- 4. EXPERIENCE (without company LinkedIn links & skills chips adjusted) -->
+    <!-- 4. EXPERIENCE -->
     <section id="experience">
       <div class="container">
         <div class="section-heading"><h2>Experience</h2></div>
@@ -301,7 +300,7 @@
       </div>
     </section>
 
-    <!-- 5. PROJECTS (with image placeholders) -->
+    <!-- 5. PROJECTS -->
     <section id="projects">
       <div class="container">
         <div class="section-heading"><h2>Projects</h2></div>
@@ -337,7 +336,7 @@
             <div class="chips"><span class="chip">Data Visualization</span><span class="chip">Data Analytics</span><span class="chip">Statistical Analysis</span></div>
             <p class="muted">Associated with University of the Punjab</p>
             <div class="img-placeholder">📱 Statistical Chart</div>
-            <div class="img-caption">Mobile Devices & Mental Health</div>
+            <div class="img-caption">Mobile Devices &amp; Mental Health</div>
           </article>
           <article class="card">
             <h3>Car price prediction using machine learning</h3><div class="meta">Nov 2023 – Dec 2023</div>
@@ -367,7 +366,7 @@
       </div>
     </section>
 
-    <!-- 7. LICENSES & CERTIFICATIONS (with image placeholders) -->
+    <!-- 7. LICENSES & CERTIFICATIONS -->
     <section id="certifications">
       <div class="container">
         <div class="section-heading"><h2>Licenses &amp; Certifications</h2></div>
